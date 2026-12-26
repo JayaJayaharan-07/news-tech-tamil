@@ -137,7 +137,7 @@ export default function App() {
             <img src="/image/N LOGO PNG.png" alt="" width={48} height={48} className="h-12 w-12 rounded-xl" />
             <span className="flex flex-col gap-1 leading-none">
               <span className="text-3xl font-extrabold tracking-wide">NEWS</span>
-              <span className="whitespace-nowrap text-[11px] font-semibold tracking-wider text-muted">TECH TAMIL</span>
+              <span className="whitespace-nowrap text-[11px] font-semibold tracking-wider text-muted">TECH AI</span>
             </span>
           </a>
           <label className="order-last flex w-full items-center gap-2 rounded-full border border-line bg-page px-4 shadow-inner transition-all duration-300 hover:border-brand/40 focus-within:border-brand focus-within:bg-surface focus-within:shadow-md focus-within:ring-4 focus-within:ring-brand/15 [&:focus-within>svg]:text-brand md:order-none md:w-auto md:flex-1">
