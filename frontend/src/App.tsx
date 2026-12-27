@@ -134,7 +134,7 @@ export default function App() {
       <header className="sticky top-0 z-30 border-b border-line bg-surface/90 shadow-sm backdrop-blur-md">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-x-6 gap-y-3 px-4 py-3">
           <a href={location.pathname} className="flex items-center gap-3" aria-label="NEWS TECH TAMIL home">
-            <img src="/image/logo.png" alt="" width={48} height={48} className="h-12 w-12 rounded-xl" />
+            <img src="/logo.png" alt="" width={48} height={48} className="h-12 w-12 rounded-xl" />
             <span className="flex flex-col gap-1 leading-none">
               <span className="text-3xl font-extrabold tracking-wide">NEWS</span>
               <span className="whitespace-nowrap text-[11px] font-semibold tracking-wider text-muted">TECH AI</span>
