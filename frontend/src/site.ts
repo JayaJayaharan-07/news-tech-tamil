@@ -9,6 +9,7 @@ export const site = {
     facebook: '',
     youtube: '',
     x: '',
+    telegram: '',
     whatsapp: '',
     linkedin: '',
   },
