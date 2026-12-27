@@ -9,8 +9,8 @@ export const site = {
     facebook: '',
     youtube: '',
     x: '',
-    twitter: '',
     whatsapp: '',
+    telegram: '',
     linkedin: '',
   },
 }
